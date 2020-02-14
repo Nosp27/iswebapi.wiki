@@ -2,6 +2,7 @@
 
 ### Iswebapi
 1. Create new field in entity in `.model` package
+2. Create getter and setter for field
 2. Create migration file: `V<version>__<migration_description>.sql` in `resources/db/migration`
 3. Run web api tests
 
