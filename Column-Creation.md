@@ -14,5 +14,7 @@
 
 
 ### Isadmin
-1. Add new field to View if needed
-2. If column is not of text type, add mappings
+1. Open `EntityView.js`. If there is no sufficient view for column data, write it
+2. Go go method `CategoryView`, `RegionView` or `FacilityView`
+3. Add `EntityField` with name, id and description
+4. If column is not of text type, add mappings
