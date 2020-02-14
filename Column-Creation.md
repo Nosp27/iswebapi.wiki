@@ -10,6 +10,7 @@
 
 ### Ismobileapp
 1. Create new field in needed model
+2. Annotate it with `@JSONField`
 2. Modify `StubConnector` results for sufficient method if needed
 2. Check json tests. Run them and add jsonned field result where it is failing
 3. If fails nowhere, write new test
